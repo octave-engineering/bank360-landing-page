@@ -4,6 +4,10 @@ import { Route, Routes } from "react-router";
 import { BrowserRouter } from "react-router-dom";
 import { Pages } from "../pages";
 import { Components } from "../components";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 // Destructure imports
 const { Home, Pricing, FAQ } = Pages;
